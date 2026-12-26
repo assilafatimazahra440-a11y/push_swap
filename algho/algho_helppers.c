@@ -15,7 +15,7 @@ t_lst *ft_lstlast(t_lst *lst)
     lst = lst->next;
 return lst;
 }
-int ft_lstsize(t_lst *lst)
+int lstsize(t_lst *lst)
 {
     unsigned int count = 0;
     while(lst){

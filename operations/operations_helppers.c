@@ -1,5 +1,5 @@
 #include "../push_swap.h"
-void ft_lstadd_front(t_doubll **lst, t_doubll *new)
+void ft_lstadd_front(t_lst **lst, t_lst *new)
 {
     if(!new  || !lst) return;
     if(*lst == NULL)

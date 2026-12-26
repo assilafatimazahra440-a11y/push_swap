@@ -62,11 +62,11 @@ void init_stack(t_lst **stack_a, int size, int *arr);
 void get_algo(char *algho, t_lst **stack_a, t_lst **stack_b, int size, int *arr);
 void print_string(char *s);
 t_lst *ft_lstlast(t_lst *lst);
-int ft_lstsize(t_lst *lst);
+int lstsize(t_lst *lst);
 int is_in_chunk(int nbr, int *chunk, int lst_size);
 void fill_chunk(int lst_size, t_lst *stack_a, int *chunk);
 // operations
-void ft_lstadd_front(t_doubll **lst, t_doubll *new);
+void ft_lstadd_front(t_lst **lst, t_lst *new);
 void push(t_lst **push_from, t_lst **push_in);
 t_lst *reverse_rotate(t_lst *lst);
 t_lst *rotate(t_lst *lst);

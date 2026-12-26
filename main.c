@@ -11,6 +11,8 @@ int	main(int ac, char *av[])
     t_lst *stack_a = NULL;
     t_lst *stack_b = NULL;
 	nbrs.arr = store_numbers(ac, av, &size, &flags);
+    if(size < 2)
+        return 0;
     init_stack(&stack_a, size, nbrs.arr);
     get_algo(flags.algho, &stack_a, &stack_b, size, nbrs.arr);
 

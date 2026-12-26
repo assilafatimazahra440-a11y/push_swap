@@ -68,7 +68,7 @@ void medium(t_lst **stack_a, t_lst **stack_b)
     }
     while(*stack_b)
     {
-        size = ft_lstsize(*stack_b);
+        size = lstsize(*stack_b);
         max_data = find_max(*stack_b);
         if((*stack_b)->data == max_data.max)
         {

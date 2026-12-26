@@ -1,4 +1,4 @@
-#include "../push_swap.h"
+#include "push_swap.h"
 
 void ft_lstadd_back(t_lst **lst, t_lst *new)
 {

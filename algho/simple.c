@@ -7,14 +7,15 @@ void simple(t_lst **stack_a, t_lst **stack_b)
     int i = 0;
     t_lst *curr = *stack_b;
     push(stack_a, stack_b);
-    print_string("pb");
-    if((*stack_b)->next)
+    print_string("pb\n");
+    if(!(*stack_b)->next)
     {
         push(stack_a, stack_b);
+        print_string("pb\n");
         if((*stack_b)->data < (*stack_b)->next->data )
         {
             *stack_b = swap(*stack_b);
-            print_string("sp");
+            print_string("sp\n");
         }
     }
     while(*stack_a)
@@ -33,31 +34,33 @@ void simple(t_lst **stack_a, t_lst **stack_b)
             while(i < position)
             {
                 *stack_b = rotate(*stack_b);
-                print_string("rb");
+                print_string("rb\n");
                 i++;
             }
             push(stack_a, stack_b);
-            print_string("pb");
+            print_string("pb\n");
             i = 0;
             while(i < position)
             {
                 *stack_b = reverse_rotate(*stack_b);
-                print_string("rrb");
+                print_string("rrb\n");
                 i++;
             }
         }
         else
         {
             push(stack_a, stack_b);
-            print_string("pb");
+            print_string("pb\n");
             last = ft_lstlast(*stack_b);
             if((*stack_b)->data < last->data)
+            {
                 *stack_b = rotate(*stack_b);
-                print_string("rb");
+                print_string("rb\n");
+            }
         }
     }
     while(*stack_b){
         push(stack_b, stack_a);
-        print_string("pa");
+        print_string("pa\n");
     }
 }

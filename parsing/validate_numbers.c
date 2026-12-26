@@ -12,12 +12,6 @@
 
 #include "../push_swap.h"
 
-void	print_errors(void)
-{
-	write(2, "Error\n", 6);
-	exit(1);
-}
-
 static char	*check_flags(char *av, int *j, int *count_dup_flags,
 		int *count_bench)
 {
