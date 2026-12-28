@@ -4,8 +4,8 @@ float calculate_disorder(int *arr, int size)
 {
     int i;
     int j;
-    float mistakes;
-    int total_pairs;
+    int mistakes;
+    float total_pairs;
 
     i = 0;
     mistakes = 0;
@@ -24,3 +24,10 @@ float calculate_disorder(int *arr, int size)
         return mistakes / total_pairs;
     return -1;
 }
+int main()
+{
+    int arr[13] = {2,1,3,4,5,6,7,8,9,10,12,12,12};
+    int dis = calculate_disorder(arr, 8) *10000;
+    printf("%d",dis);
+}
+// check write faillure

@@ -42,6 +42,18 @@ typedef struct st_max_data
 	int	position;
 	int	max;
 }	t_max_data;
+
+typedef struct st_operations_data
+{
+	int total_oprations;
+	int sb;
+	int pb;
+	int pa;
+	int ra;
+	int rb;
+	int rra;
+	int rrb;
+}	t_operations_data;
 // parsing
 int		is_space(char c);
 void	skip_spaces(int *j, char *av);
@@ -71,6 +83,7 @@ void push(t_lst **push_from, t_lst **push_in);
 t_lst *reverse_rotate(t_lst *lst);
 t_lst *rotate(t_lst *lst);
 t_lst *swap(t_lst *lst);
+void print_disorder(float disorder);
 
 
 
