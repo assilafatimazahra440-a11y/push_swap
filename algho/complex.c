@@ -45,35 +45,40 @@ void    assign_position(t_lst *stack_a, int *chunk, int lst_size)
         curr = curr->next;
     }
 }
+void push_to_a(t_lst **stack_b, t_lst **stack_a, int *i, int *count)
+{
+    int a_size;
+    int j;
+    int mask;
+
+    a_size = lstsize(*stack_a);
+    j = 0;
+    mask = get_mask((*i)+1);
+    while(j < a_size)
+    {
+        if(((*stack_a)->position & mask) == 0)
+        {
+            push(stack_a,stack_b);
+            print_string("pb");
+            (*count)++;
+        }
+        else
+        {
+            *stack_a = rotate(*stack_a);
+            print_string("ra");
+        }
+        j++;
+    }
+}
 void sort_stack_a(int max_bits,t_lst **stack_b, t_lst **stack_a)
 {
     int i;
     i = 0;
-    int a_size;
-    int j;
-    int mask;
     int count;
     while(i < max_bits)
     {
-        a_size = lstsize(*stack_a);
-        j = 0;
-        mask = get_mask(i+1);
         count = 0;
-        while(j < a_size)
-        {
-            if(((*stack_a)->position & mask) == 0)
-            {
-                push(stack_a,stack_b);
-                print_string("pb");
-                count++;
-            }
-            else
-            {
-                *stack_a = rotate(*stack_a);
-                print_string("ra");
-            }
-            j++;
-        }
+        push_to_a(stack_b, stack_a, &i, &count);
         j = 0;
         while(j < count)
         {
