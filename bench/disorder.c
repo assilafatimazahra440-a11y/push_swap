@@ -1,4 +1,5 @@
 #include "../push_swap.h"
+
 static void	printarr(float disorder)
 {
 	char	arr[40];
